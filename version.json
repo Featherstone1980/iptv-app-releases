@@ -1,5 +1,6 @@
 {
-    "versionName": "2.0.285",
-    "downloadUrl": "https://raw.githubusercontent.com/DevStreamPro/iptv-app-releases/main/app-release.apk",
-    "releaseNotes": "Official update v2.0.285"
+  "versionName": "2.0.286",
+  "downloadUrl": "https://raw.githubusercontent.com/DevStreamPro/iptv-app-releases/main/app-release.apk",
+  "releaseNotes": "Fast ISP-block & TCP-timeout automatic Backup Live TV failover (~4.5s cross-provider shield).",
+  "versionCode": 286
 }
