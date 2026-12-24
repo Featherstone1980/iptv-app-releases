@@ -1,6 +1,6 @@
 {
-  "versionName": "2.0.288",
+  "versionName": "2.0.289",
   "downloadUrl": "https://raw.githubusercontent.com/DevStreamPro/iptv-app-releases/main/app-beta.apk",
-  "releaseNotes": "Fixed duplicate/ghost provider slot cloning during sync and eliminated purple video streaks on Amlogic/Droidlogic Android TV boxes.",
-  "versionCode": 288
+  "releaseNotes": "Fixed empty EPG guide spinner on startup by eliminating Curated Guide cache contention, pooling duplicate extra-TV slots, and deferring background cold-boot syncs.",
+  "versionCode": 289
 }
