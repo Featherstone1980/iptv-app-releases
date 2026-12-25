@@ -1,6 +1,6 @@
 {
-  "versionName": "2.0.290",
+  "versionName": "2.0.291",
   "downloadUrl": "https://raw.githubusercontent.com/DevStreamPro/iptv-app-releases/main/app-release.apk",
-  "releaseNotes": "Fixed Session Handoff crash on Unicode channel names and added instant HTTP 513 failover with automatic sibling-line rotation.",
-  "versionCode": 290
+  "releaseNotes": "Fixed Live TV failover on HLS Bridge and multi-line accounts when a slot returns HTTP 513/405, preventing cross-provider mirror mismatch and adding instant Attempt-0 healthy line rotation.",
+  "versionCode": 291
 }
