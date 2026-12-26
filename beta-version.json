@@ -1,6 +1,5 @@
 {
-  "versionName": "2.0.291",
-  "downloadUrl": "https://raw.githubusercontent.com/DevStreamPro/iptv-app-releases/main/app-beta.apk",
-  "releaseNotes": "Fixed Live TV failover on HLS Bridge and multi-line accounts when a slot returns HTTP 513/405, preventing cross-provider mirror mismatch and adding instant Attempt-0 healthy line rotation.",
-  "versionCode": 291
+    "releaseNotes":  "Official update v2.0.292",
+    "versionName":  "2.0.292",
+    "downloadUrl":  "https://raw.githubusercontent.com/DevStreamPro/iptv-app-releases/main/app-release.apk"
 }

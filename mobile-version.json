@@ -1,6 +1,5 @@
 {
-  "versionName": "2.0.276",
-  "downloadUrl": "https://raw.githubusercontent.com/DevStreamPro/iptv-app-releases/main/mobile-app-release.apk",
-  "releaseNotes": "Official update v2.0.276",
-  "versionCode": 276
+    "releaseNotes":  "Official update v2.0.277",
+    "versionName":  "2.0.277",
+    "downloadUrl":  "https://raw.githubusercontent.com/DevStreamPro/iptv-app-releases/main/mobile-app-release.apk"
 }
